@@ -21,6 +21,8 @@ Open the V2 pilot site:
 
 Bookmark this address after confirming that the Service Operations sign-in page has opened.
 
+![Service Operations sign-in screen](images/sign-in.png)
+
 ## Sign in
 
 1. Select **Continue with Microsoft**.
