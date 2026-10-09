@@ -9,6 +9,7 @@ Job Book Admins can:
 - view all available regional Job Books;
 - search and filter Job Book entries;
 - create a new entry and receive the allocated Job Number after saving;
+- assign or reassign the mechanic attending the job;
 - correct Equipment, Customer/Site, Contact, job description and Customer PO details;
 - create a Customer and Site when the correct records do not already exist;
 - update approved Equipment details and explicitly move Equipment to the correct Site; and
@@ -16,7 +17,7 @@ Job Book Admins can:
 
 Job Book Admins cannot:
 
-- assign, reassign or email a technician;
+- email a technician from the Job Book;
 - schedule operational work;
 - change GreenTree or Timecloud entry markers;
 - review Job Cards or private Job Card evidence;
@@ -59,9 +60,11 @@ Search first to make sure the work has not already been entered.
 5. Select the Site Contact when one is available and relevant.
 6. Enter a clear **Description of the job**. This field is required.
 7. Enter the **Customer PO** if one was supplied.
-8. Leave technician assignment and operational scheduling to the Service Coordinator.
-9. Select **Add to Job Book** once.
-10. Wait for the saved entry and its allocated Job Number to appear before closing the page.
+8. Select the **Mechanic** who should attend, or leave the entry **Unassigned** if this is not yet
+   known. Use the search box when the technician list is long.
+9. Leave operational scheduling to the Service Coordinator.
+10. Select **Add to Job Book** once.
+11. Wait for the saved entry and its allocated Job Number to appear before closing the page.
 
 The permanent number is allocated by the system. Never try to invent, reuse or manually replace it.
 
@@ -82,6 +85,7 @@ or report the exact message. Do not retry as a new Job.
    - Equipment;
    - Customer and Site;
    - Contact;
+   - assigned mechanic;
    - job description; or
    - Customer PO.
 4. Review the location carefully. The Job address follows the selected Site.
@@ -145,7 +149,8 @@ reverse a completed Equipment move.
 | Void is disabled | Read the button explanation. Coordinator-managed or protected entered work cannot be voided by this role. |
 | A save reports a conflict | Reload the current record, recheck the correction and try once more. |
 | The page shows **GT sync warning** or **Load warning** | Avoid guessing the missing status. Retry once when offered, then report the exact warning. |
-| Technician, email or marker controls are unavailable | This is expected for Job Book Admin. Ask a Service Coordinator or Office Admin to perform the separately authorised action. |
+| A mechanic cannot be found | Open the **Mechanic** list and search by name or contact detail. Leave the entry **Unassigned** if the correct person is not yet known. |
+| Email or marker controls are unavailable | This is expected for Job Book Admin. Ask a Service Coordinator or Office Admin to perform the separately authorised action. |
 
 Back to [Service Operations user guides](Home) · [Getting started and signing in](Getting-Started-and-Signing-In)
 
