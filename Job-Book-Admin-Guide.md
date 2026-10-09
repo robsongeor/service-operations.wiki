@@ -52,12 +52,16 @@ Search first to make sure the work has not already been entered.
 2. Select **+ New entry**.
 3. Search for and select the Equipment.
    - Search by fleet number, alternate fleet number, serial number, make or model.
+   - Check the make, model, Customer and Site shown in the search result before selecting it. Similar
+     fleet numbers may belong to an attachment or a different machine.
    - If the machine is genuinely not known yet, select **Equipment not known yet**. The entry must
      be reconciled with the correct Equipment later.
    - If no matching Equipment exists, use **Equipment not known yet** and ask an authorised person
      to create or reconcile the Equipment record.
-4. Check the Customer, Site and address that follow the selected Equipment.
-5. Select the Site Contact when one is available and relevant.
+4. Check the Customer, Site and address that appear after selecting the Equipment. Use **Change** if
+   you selected the wrong machine.
+5. Select the Site Contact when one is available and relevant. Leave **No contact** selected when no
+   contact should be recorded for the Job.
 6. Enter a clear **Description of the job**. This field is required.
 7. Enter the **Customer PO** if one was supplied.
 8. Select the **Mechanic** who should attend, or leave the entry **Unassigned** if this is not yet
@@ -67,6 +71,20 @@ Search first to make sure the work has not already been entered.
 11. Wait for the saved entry and its allocated Job Number to appear before closing the page.
 
 The permanent number is allocated by the system. Never try to invent, reuse or manually replace it.
+
+### Final check before saving
+
+Before selecting **Add to Job Book**, confirm that the form shows:
+
+- the correct Equipment, including fleet number and make/model;
+- the Customer, Site and address where the Equipment is currently located;
+- the relevant Site Contact, or **No contact**;
+- a clear description of the required work;
+- the correct Mechanic, or **Unassigned** when this is not yet known; and
+- the Customer PO when one was supplied.
+
+The **Add to Job Book** button becomes available once the required Equipment and job description
+are present and any location check has finished.
 
 ### If a save needs confirmation
 
