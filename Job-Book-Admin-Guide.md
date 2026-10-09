@@ -9,7 +9,6 @@ Job Book Admins can:
 - view all available regional Job Books;
 - search and filter Job Book entries;
 - create a new entry and receive the allocated Job Number after saving;
-- record requested timing or Customer availability while entering a new Job;
 - correct Equipment, Customer/Site, Contact, job description and Customer PO details;
 - create a Customer and Site when the correct records do not already exist;
 - update approved Equipment details and explicitly move Equipment to the correct Site; and
@@ -18,7 +17,7 @@ Job Book Admins can:
 Job Book Admins cannot:
 
 - assign, reassign or email a technician;
-- use the operational Scheduling workspace;
+- schedule operational work;
 - change GreenTree or Timecloud entry markers;
 - review Job Cards or private Job Card evidence;
 - move work into Service coordination; or
@@ -60,12 +59,9 @@ Search first to make sure the work has not already been entered.
 5. Select the Site Contact when one is available and relevant.
 6. Enter a clear **Description of the job**. This field is required.
 7. Enter the **Customer PO** if one was supplied.
-8. Leave technician assignment to the Service Coordinator.
-9. Under **Scheduling**, record a requested date, time or Customer availability when it was supplied.
-   This records the request with the Job; it does not allocate a technician or give access to the
-   operational Scheduling workspace.
-10. Select **Add to Job Book** once.
-11. Wait for the saved entry and its allocated Job Number to appear before closing the page.
+8. Leave technician assignment and operational scheduling to the Service Coordinator.
+9. Select **Add to Job Book** once.
+10. Wait for the saved entry and its allocated Job Number to appear before closing the page.
 
 The permanent number is allocated by the system. Never try to invent, reuse or manually replace it.
 
