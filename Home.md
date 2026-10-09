@@ -19,7 +19,7 @@ Job Book Admins can use:
 - **Equipment** to find machines, update approved machine details and move Equipment to the correct Site.
 
 Job Book Admins do not assign or email technicians, change GreenTree or Timecloud entry markers,
-review Job Cards, schedule operational work or use Service coordination.
+review Job Cards, use the operational Scheduling workspace or use Service coordination.
 
 ## Need help?
 
