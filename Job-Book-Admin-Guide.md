@@ -72,6 +72,20 @@ Search first to make sure the work has not already been entered.
 
 The permanent number is allocated by the system. Never try to invent, reuse or manually replace it.
 
+### Screenshots
+
+#### Search for the equipment
+
+![Search results for equipment FN2695](https://github.com/user-attachments/assets/889f666e-4a10-441f-bb84-d9582da401a0)
+
+#### Check the customer, site and contact
+
+![Selected equipment with customer, site and contact](https://github.com/user-attachments/assets/87978002-62bd-4d3b-869b-72c2f2a724bc)
+
+#### Review the completed entry before saving
+
+![Completed Job Book entry ready for review](https://github.com/user-attachments/assets/b3664bb1-7ed0-4355-a993-d6d3de45b6e6)
+
 ### Final check before saving
 
 Before selecting **Add to Job Book**, confirm that the form shows:
